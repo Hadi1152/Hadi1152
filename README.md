@@ -79,11 +79,9 @@ Also in the lab: [wallet risk, two hops out](https://hadi-portfolio.hadihajahmad
 
 ### Stack
 
-<img alt="Python, PyTorch, scikit-learn, TypeScript, Next.js, React, Astro, Node.js, Express, PostgreSQL, Prisma, Supabase" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,ts,nextjs,react,astro,nodejs,express,postgres,prisma,supabase&theme=light&perline=12#gh-light-mode-only">
-<img alt="Python, PyTorch, scikit-learn, TypeScript, Next.js, React, Astro, Node.js, Express, PostgreSQL, Prisma, Supabase" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,ts,nextjs,react,astro,nodejs,express,postgres,prisma,supabase&theme=dark&perline=12#gh-dark-mode-only">
+<img alt="Python, PyTorch, scikit-learn, TypeScript, Next.js, React, Astro, Node.js, Express, PostgreSQL, Prisma, Supabase" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,ts,nextjs,react,astro,nodejs,express,postgres,prisma,supabase&theme=dark&perline=12">
 <br>
-<img alt="three.js, Cloudflare, Docker, Kubernetes, Go, Laravel, PHP, Flutter, Dart, Java, C++, Git" src="https://skillicons.dev/icons?i=threejs,cloudflare,docker,kubernetes,go,laravel,php,flutter,dart,java,cpp,git&theme=light&perline=12#gh-light-mode-only">
-<img alt="three.js, Cloudflare, Docker, Kubernetes, Go, Laravel, PHP, Flutter, Dart, Java, C++, Git" src="https://skillicons.dev/icons?i=threejs,cloudflare,docker,kubernetes,go,laravel,php,flutter,dart,java,cpp,git&theme=dark&perline=12#gh-dark-mode-only">
+<img alt="three.js, Cloudflare, Docker, Kubernetes, Go, Laravel, PHP, Flutter, Dart, Java, C++, Git" src="https://skillicons.dev/icons?i=threejs,cloudflare,docker,kubernetes,go,laravel,php,flutter,dart,java,cpp,git&theme=dark&perline=12">
 
 ---
 
