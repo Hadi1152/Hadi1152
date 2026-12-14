@@ -85,8 +85,17 @@ Also in the lab: [wallet risk, two hops out](https://hadi-portfolio.hadihajahmad
 
 ---
 
+<p align="center">
+  <b>Hadi Haj Ahmad</b> · Software &amp; AI Engineer · Idlib, Syria · Founder &amp; CEO of <a href="https://astrabyte.pages.dev">AstraByte</a>
+  <br>
+  <sub>I build complete products, with the data pipelines and models that run inside them.</sub>
+</p>
+
+<details>
+<summary><sub>Read in Arabic</sub></summary>
 <div dir="rtl">
 
-**هادي حاج أحمد**، مهندس برمجيات وذكاء اصطناعي من إدلب، ومؤسس [أسترا بايت](https://astrabyte.pages.dev). أبني منتجات متكاملة مع خطوط البيانات والنماذج التي تعمل بداخلها. الموقع متاح أيضاً [باللغة العربية](https://hadi-portfolio.hadihajahmad.workers.dev/ar).
+**هادي حاج أحمد**، مهندس برمجيات وذكاء اصطناعي من إدلب، سوريا، ومؤسس [أسترا بايت](https://astrabyte.pages.dev) ومديرها التنفيذي. أبني منتجات متكاملة مع خطوط البيانات والنماذج التي تعمل بداخلها، وأعمل حالياً على أنظمة الاسترجاع (RAG) وكشف الاحتيال والشذوذ وصفحات المنتجات ثلاثية الأبعاد. متاح للعمل عن بُعد وللمشاريع الحرة. الموقع متاح أيضاً [باللغة العربية](https://hadi-portfolio.hadihajahmad.workers.dev/ar).
 
 </div>
+</details>
