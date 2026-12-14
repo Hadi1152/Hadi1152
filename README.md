@@ -79,15 +79,11 @@ Also in the lab: [wallet risk, two hops out](https://hadi-portfolio.hadihajahmad
 
 ### Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cpytorch%2Csklearn%2Cts%2Cnextjs%2Creact%2Castro%2Cnodejs%2Cexpress%2Cpostgres%2Cprisma%2Csupabase&theme=dark&perline=12">
-  <img alt="Python, PyTorch, scikit-learn, TypeScript, Next.js, React, Astro, Node.js, Express, PostgreSQL, Prisma, Supabase" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,ts,nextjs,react,astro,nodejs,express,postgres,prisma,supabase&theme=light&perline=12">
-</picture>
+<img alt="Python, PyTorch, scikit-learn, TypeScript, Next.js, React, Astro, Node.js, Express, PostgreSQL, Prisma, Supabase" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,ts,nextjs,react,astro,nodejs,express,postgres,prisma,supabase&theme=light&perline=12#gh-light-mode-only">
+<img alt="Python, PyTorch, scikit-learn, TypeScript, Next.js, React, Astro, Node.js, Express, PostgreSQL, Prisma, Supabase" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,ts,nextjs,react,astro,nodejs,express,postgres,prisma,supabase&theme=dark&perline=12#gh-dark-mode-only">
 <br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=threejs%2Ccloudflare%2Cdocker%2Ckubernetes%2Cgo%2Claravel%2Cphp%2Cflutter%2Cdart%2Cjava%2Ccpp%2Cgit&theme=dark&perline=12">
-  <img alt="three.js, Cloudflare, Docker, Kubernetes, Go, Laravel, PHP, Flutter, Dart, Java, C++, Git" src="https://skillicons.dev/icons?i=threejs,cloudflare,docker,kubernetes,go,laravel,php,flutter,dart,java,cpp,git&theme=light&perline=12">
-</picture>
+<img alt="three.js, Cloudflare, Docker, Kubernetes, Go, Laravel, PHP, Flutter, Dart, Java, C++, Git" src="https://skillicons.dev/icons?i=threejs,cloudflare,docker,kubernetes,go,laravel,php,flutter,dart,java,cpp,git&theme=light&perline=12#gh-light-mode-only">
+<img alt="three.js, Cloudflare, Docker, Kubernetes, Go, Laravel, PHP, Flutter, Dart, Java, C++, Git" src="https://skillicons.dev/icons?i=threejs,cloudflare,docker,kubernetes,go,laravel,php,flutter,dart,java,cpp,git&theme=dark&perline=12#gh-dark-mode-only">
 
 ---
 
